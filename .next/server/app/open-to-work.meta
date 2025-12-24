@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/open-to-work/layout,_N_T_/open-to-work/page,_N_T_/open-to-work"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/open-to-work/__PAGE__",
+    "/open-to-work",
+    "/_index",
+    "/_head"
+  ]
+}
